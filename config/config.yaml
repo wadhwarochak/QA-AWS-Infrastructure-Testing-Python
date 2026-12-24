@@ -1,0 +1,30 @@
+
+project:
+  name: QA-AWS-Infrastructure-Testing-Python
+  version: 1.0.0
+  environment: poc
+
+aws:
+  region: ap-south-1
+
+testing:
+  framework: pytest
+  log_level: INFO
+
+services:
+  s3:
+    enabled: true
+  ec2:
+    enabled: true
+  iam:
+    enabled: true
+  vpc:
+    enabled: true
+  cloudwatch:
+    enabled: true
+  rds:
+    enabled: true
+
+reporting:
+  format: html
+  output_directory: reports

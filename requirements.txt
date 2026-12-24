@@ -1,0 +1,14 @@
+# Core AWS SDK
+boto3
+
+# Configuration
+PyYAML
+python-dotenv
+
+# Testing
+pytest
+pytest-cov
+pytest-html
+
+# Utilities
+requests
